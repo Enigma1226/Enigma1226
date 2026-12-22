@@ -19,10 +19,10 @@
     <td width="50%" valign="top">
       <h3>📊 Stats</h3>
       <p align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&theme=tokyonight&hide_border=true" width="100%" />
+        <img src="https://github-readme-stats.vercel.app/api?username=Enigma1226&show_icons=true&theme=tokyonight&hide_border=true" width="100%" />
       </p>
       <p align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_KAMU&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Enigma1226&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
       </p>
     </td>
   </tr>
