@@ -1,6 +1,6 @@
 # 👋 Hello, I'm llyyn!
 
-**Building digital worlds & IoT projects, one line of code at a time. PPLG Student | Game Dev Enthusiast 🎮 | IoT & Mobile Dev ⚡**
+**Building digital worlds & IoT projects, one line of code at a time. PPLG Student | Software Engineer | Keyboard Warrior ⚡**
 
 ---
 
@@ -8,10 +8,10 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🟢 Current Status</h3>
-      <p>Lagi fokus ngulik Game Dev, Mobile App, WhatsApp Bot, dan eksperimen IoT.</p>
+      <p>Hanya Seseorang yang hobi bereksperimen dan mencoba memahami dunia bekerja.</p>
       <ul>
         <li><b>🎮 Game Dev:</b> Eksplorasi 2D/3D prototype & shader di Unity (C#).</li>
-        <li><b>📱 Mobile & Web:</b> Bikin aplikasi Flutter (Dart) dan backend pakai Laravel.</li>
+        <li><b>📱 Mobile & Web:</b> Bikin aplikasi Flutter (Dart) dan java serta backend pakai Laravel.</li>
         <li><b>🤖 Bot Project:</b> Ngembangin bot WhatsApp <i>Arrodes</i> pakai Node.js & Baileys.</li>
         <li><b>⚡ IoT & Embedded:</b> Simulasi & project Arduino, ESP32, dan OLED di Wokwi.</li>
       </ul>
