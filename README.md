@@ -1,6 +1,6 @@
 # 👋 Hello, I'm llyyn!
 
-**Building digital worlds & IoT projects, one line of code at a time. PPLG Student | Software Engineer | Keyboard Warrior ⚡**
+**Building digital worlds & IoT projects, one line of code at a time. PPLG Student | Software Engineer | Keyboard Warrior | Vibe Coder**
 
 ---
 
@@ -18,12 +18,12 @@
     </td>
     <td width="50%" valign="top">
       <h3>📊 Stats</h3>
-   <p align="center">
-     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Enigma1226&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
-   </p>
-   <p align="center">
-     <img src="https://komarev.com/ghpvc/?username=Enigma1226&style=for-the-badge&color=blueviolet" />
-   </p>
+      <p align="center">
+        <img src="https://streak-stats.demolab.com?user=Enigma1226&theme=tokyonight&hide_border=true" width="100%" />
+      </p>
+      <p align="center">
+        <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Enigma1226&theme=tokyo-night&hide_border=true" width="100%" />
+      </p>
     </td>
   </tr>
 </table>
@@ -33,6 +33,7 @@
 ### 🛠️ Tech Stack & Tools
 
 **Languages & Frameworks:**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
