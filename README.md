@@ -18,12 +18,12 @@
     </td>
     <td width="50%" valign="top">
       <h3>📊 Stats</h3>
-      <p align="center">
-        <img src="https://streak-stats.demolab.com?user=Enigma1226&theme=tokyonight&hide_border=true" width="100%" />
-      </p>
-      <p align="center">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=Enigma1226&theme=tokyo-night&hide_border=true" width="100%" />
-      </p>
+   <p align="center">
+     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Enigma1226&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
+   </p>
+   <p align="center">
+     <img src="https://komarev.com/ghpvc/?username=Enigma1226&style=for-the-badge&color=blueviolet" />
+   </p>
     </td>
   </tr>
 </table>
