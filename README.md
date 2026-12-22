@@ -8,10 +8,10 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🟢 Current Status</h3>
-      <p>Hanya Seseorang yang hobi bereksperimen dan mencoba memahami dunia bekerja.</p>
+      <p>Hanya seseorang yang hobi bereksperimen dan mencoba memahami cara dunia bekerja.</p>
       <ul>
         <li><b>🎮 Game Dev:</b> Eksplorasi 2D/3D prototype & shader di Unity (C#).</li>
-        <li><b>📱 Mobile & Web:</b> Bikin aplikasi Flutter (Dart) dan java serta backend pakai Laravel.</li>
+        <li><b>📱 Mobile & Web:</b> Bikin aplikasi Flutter (Dart) dan Java, serta backend pakai Laravel.</li>
         <li><b>🤖 Bot Project:</b> Ngembangin bot WhatsApp <i>Arrodes</i> pakai Node.js & Baileys.</li>
         <li><b>⚡ IoT & Embedded:</b> Simulasi & project Arduino, ESP32, dan OLED di Wokwi.</li>
       </ul>
@@ -19,10 +19,10 @@
     <td width="50%" valign="top">
       <h3>📊 Stats</h3>
       <p align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=Enigma1226&show_icons=true&theme=tokyonight&hide_border=true" width="100%" />
+        <img src="https://streak-stats.demolab.com?user=Enigma1226&theme=tokyonight&hide_border=true" width="100%" />
       </p>
       <p align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Enigma1226&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
+        <img src="https://github-readme-activity-graph.vercel.app/graph?username=Enigma1226&theme=tokyo-night&hide_border=true" width="100%" />
       </p>
     </td>
   </tr>
@@ -36,6 +36,7 @@
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
